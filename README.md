@@ -1,4 +1,5 @@
-<p data-importer="text" align="left"># Hi, I'm Manuel !<br><br>## About Me<br><br>- 💻 Learning information technology and technical support<br>- 🌐 Studying computer networking and Cisco fundamentals<br>- 🐧 Practicing Linux using Ubuntu<br>- 🔐 Interested in cybersecurity and ethical hacking<br>- 🧠 Developing problem-solving and troubleshooting skills<br>- 🚀 Building projects to document my learning journey</p>
+<p data-importer="text" align="left">
+  <h1 > Hi, I'm Manuel! </h1> <br><br> About Me<br><br>- 💻 Learning information technology and technical support<br>- 🌐 Studying computer networking and Cisco fundamentals<br>- 🐧 Practicing Linux using Ubuntu<br>- 🔐 Interested in cybersecurity and ethical hacking<br>- 🧠 Developing problem-solving and troubleshooting skills<br>- 🚀 Building projects to document my learning journey</p>
 
 ###
 
